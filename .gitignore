@@ -1,0 +1,23 @@
+﻿# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.spec
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Claude
+.claude/
+
+# Sample / template data (large files)
+*.xlsx
+*.pdf
+
+# Temp files
+*.tmp
+temp/
